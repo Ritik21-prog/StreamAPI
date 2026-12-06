@@ -16,5 +16,8 @@ public class Main1{
 
         System.out.println(car.getName());
         System.out.println(car.getPrice());
+
+        System.out.println("Hello1");
+        System.out.println("Hello2");
     }
 }
