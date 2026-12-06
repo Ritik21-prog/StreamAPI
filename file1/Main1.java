@@ -23,8 +23,8 @@ public class Main1{
         System.out.println("Changes by US Team1");
         System.out.println("Changes by US Team2");
 
-        System.out.println("Changes made by Indian Team1");
-        System.out.println("Changes made by Indian Team2");
+        System.out.println("Changes made by Indian Team1 in branch Develop");
+        System.out.println("Changes made by Indian Team2 in branch Develop");
         
     }
 }
