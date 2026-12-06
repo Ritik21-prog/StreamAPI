@@ -1,0 +1,20 @@
+public class Main1{
+
+    public static void main(String[] args)
+    {
+        Car car=new Car() {
+            @Override
+            public int getPrice() {
+                return 100000;
+            }
+
+            @Override
+            public String getName() {
+                return "Honda City";
+            }
+        };
+
+        System.out.println(car.getName());
+        System.out.println(car.getPrice());
+    }
+}

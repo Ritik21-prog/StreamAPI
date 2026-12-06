@@ -1,0 +1,7 @@
+public class ThreadMain {
+    public static void main(String[] args)
+    {
+        World world=new World();
+        world.start();
+    }
+}
